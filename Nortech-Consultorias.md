@@ -5,6 +5,7 @@ Somos una consultoría de software dedicada a la creación de páginas web y apl
 * Ciberseguridad: Protección contra amenazas y vulnerabilidades en aplicaciones y redes.
 * Infraestructuras: Diseño y gestión de infraestructuras tecnológicas para asegurar un funcionamiento óptimo.
   
+## Equipo
 Líder
 ![image](https://github.com/user-attachments/assets/7cb4d2d6-05d4-4b08-b045-588c06b66782)
 Sub-Lider
